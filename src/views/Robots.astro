@@ -1,0 +1,61 @@
+---
+import Site from '../layouts/Site.astro';
+import { fieldVideos, robots } from '../data/projects';
+import { profile } from '../data/profile';
+import { filePreview, page, translated, type Language } from '../site';
+
+const { language } = Astro.props as { language: Language };
+const t = (ja: string, en: string) => translated(language, ja, en);
+const title = t('ロボットギャラリー', 'Robots');
+const summary = t('水上の環境観測に向けて開発した機体と、琵琶湖・屋外プールでの実験を紹介します。', 'Robots developed for aquatic environmental monitoring, with demonstrations from Lake Biwa and outdoor pool trials.');
+---
+<Site title={title} description={summary} section="robots" language={language}>
+  <section class="shell page-intro">
+    <h1>{title}</h1>
+    <p>{summary}</p>
+  </section>
+  <div class="shell robot-list">
+    {robots.map((robot) => (
+      <article class="robot-feature" id={robot.id}>
+        <figure><img class="robot-photo" src={robot.image} alt={t(robot.alt, robot.altEn)} width="1280" height="960" loading="lazy" /></figure>
+        <div class="robot-info">
+          <h2 lang="en">{robot.name}</h2><p class="robot-type">{t(robot.type, robot.typeEn)}</p><p>{t(robot.description, robot.descriptionEn)}</p>
+          <div class="actions">
+            <a href={`https://www.youtube.com/watch?v=${robot.video}`}>{t('デモ動画（YouTube）', 'Demo (YouTube)')}</a>
+            <a href={`${page('research', language)}#${robot.topic}`}>{t('関連研究', 'Related research')}</a>
+          </div>
+          {!filePreview && <details class="video-details" data-video={robot.video}>
+            <summary>{t('このページで動画を再生', 'Play here')}</summary>
+            <div class="video-player" data-player data-title={t(`${robot.name} デモ動画`, `${robot.name} demonstration`)}></div>
+          </details>}
+        </div>
+      </article>
+    ))}
+    <section class="section" id="prototypes" aria-labelledby="field-title">
+      <div class="section-top"><h2 id="field-title">{t('試作機・実環境実験', 'Prototypes and field tests')}</h2><a href={profile.legacyVideos} hreflang="ja">{t('実験動画の一覧', 'Video archive (Japanese)')}</a></div>
+      <ul class="field-list">
+        {fieldVideos.map((video) => <li><div><h3>{t(video.title, video.titleEn)}</h3><p>{t(video.note, video.noteEn)}</p></div><a href={`https://drive.google.com/file/d/${video.id}/preview`} aria-label={t(`${video.title}の動画をGoogle Driveで開く`, `Open ${video.titleEn} video in Google Drive`)}>{t('動画を開く', 'Watch video')}</a></li>)}
+      </ul>
+    </section>
+  </div>
+  <script>
+    for (const details of document.querySelectorAll<HTMLDetailsElement>('[data-video]')) {
+      const player = details.querySelector<HTMLElement>('[data-player]');
+      const videoId = details.dataset.video;
+      if (!player || !videoId || !/^[\w-]{11}$/.test(videoId)) continue;
+      details.addEventListener('toggle', () => {
+        if (!details.open) {
+          player.replaceChildren();
+          return;
+        }
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}`;
+        iframe.title = player.dataset.title ?? 'YouTube';
+        iframe.allow = 'encrypted-media; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        player.replaceChildren(iframe);
+      });
+    }
+  </script>
+</Site>

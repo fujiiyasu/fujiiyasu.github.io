@@ -1,0 +1,72 @@
+---
+import '../styles/site.css';
+import { profile } from '../data/profile';
+import { page, translated, type Language, type Section } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  section: Section;
+  language: Language;
+}
+
+const { title, description, section, language } = Astro.props;
+const t = (ja: string, en: string) => translated(language, ja, en);
+const links: { key: Section; label: string }[] = [
+  { key: 'home', label: t('プロフィール', 'Profile') },
+  { key: 'research', label: t('研究', 'Research') },
+  { key: 'publications', label: t('業績', 'Publications') },
+  { key: 'robots', label: t('ロボット', 'Robots') },
+];
+const name = t(profile.name, profile.nameEn);
+const fullTitle = section === 'home' ? name : `${title} | ${name}`;
+const languages = [{ code: 'ja', label: '日本語' }, { code: 'en', label: 'English' }] as const;
+const alternate = (lang: Language) => Astro.site ? new URL(page(section, lang), Astro.site) : page(section, lang);
+---
+<!doctype html>
+<html lang={language}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#fcfbf8" />
+    <title>{fullTitle}</title>
+    {Astro.site && <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />}
+    {languages.map(({ code }) => <link rel="alternate" hreflang={code} href={alternate(code)} />)}
+  </head>
+  <body>
+    <a class="skip" href="#main">{t('本文へ移動', 'Skip to content')}</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href={page('home', language)}>
+          <span lang="en">{profile.nameEn}</span>
+        </a>
+        <nav class="languages" aria-label={t('表示言語', 'Language')}>
+          {languages.map(({ code, label }) => code === language
+            ? <span lang={code} aria-current="true">{label}</span>
+            : <a href={page(section, code)} hreflang={code} lang={code} data-language-link>{label}</a>)}
+        </nav>
+        <nav class="site-nav" aria-label={t('メインメニュー', 'Main navigation')}>
+          {links.map((link) => <a href={page(link.key, language)} aria-current={section === link.key ? 'page' : undefined}>{link.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <div class="site-content">
+      <main id="main"><slot /></main>
+      <footer class="site-footer">
+        <div class="shell footer-inner">
+          <span lang="en">{profile.nameEn}</span>
+          <a href={profile.legacy} hreflang="ja">{t('旧サイト（Google Sites）', 'Google Sites archive (Japanese)')}</a>
+        </div>
+      </footer>
+    </div>
+    <script>
+      const languageLink = document.querySelector<HTMLAnchorElement>('[data-language-link]');
+      if (languageLink) {
+        const applyFragment = () => { languageLink.hash = window.location.hash; };
+        applyFragment();
+        window.addEventListener('hashchange', applyFragment);
+      }
+    </script>
+  </body>
+</html>
