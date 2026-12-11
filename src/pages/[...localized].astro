@@ -1,14 +1,12 @@
 ---
-import { route, type Language, type Section } from '../site';
+import { languageCodes, route, siteSections } from '../site';
 import Home from '../views/Home.astro';
 import Research from '../views/Research.astro';
 import Publications from '../views/Publications.astro';
 import Robots from '../views/Robots.astro';
 
 export function getStaticPaths() {
-  const sections: Section[] = ['home', 'research', 'publications', 'robots'];
-  const languages: Language[] = ['ja', 'en'];
-  return languages.flatMap((language) => sections.map((section) => ({
+  return languageCodes.flatMap((language) => siteSections.map((section) => ({
     params: { localized: route(section, language) || undefined },
     props: { section, language },
   })));

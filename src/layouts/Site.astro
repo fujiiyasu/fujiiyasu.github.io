@@ -19,7 +19,7 @@ const links: { key: Section; label: string }[] = [
   { key: 'robots', label: t('ロボット', 'Robots') },
 ];
 const name = t(profile.name, profile.nameEn);
-const fullTitle = section === 'home' ? name : `${title} | ${name}`;
+const fullTitle = section === 'home' ? title : `${title} | ${name}`;
 const languages = [{ code: 'ja', label: '日本語' }, { code: 'en', label: 'English' }] as const;
 const alternate = (lang: Language) => Astro.site ? new URL(page(section, lang), Astro.site) : page(section, lang);
 ---

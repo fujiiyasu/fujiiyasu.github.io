@@ -1,8 +1,10 @@
 export const filePreview = import.meta.env.PUBLIC_FILE_PREVIEW === '1';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
-export type Language = 'ja' | 'en';
-export type Section = 'home' | 'research' | 'publications' | 'robots';
+export const languageCodes = ['ja', 'en'] as const;
+export const siteSections = ['home', 'research', 'publications', 'robots'] as const;
+export type Language = (typeof languageCodes)[number];
+export type Section = (typeof siteSections)[number];
 
 export function translated<T>(language: Language, japanese: T, english: T): T {
   return language === 'en' ? english : japanese;
