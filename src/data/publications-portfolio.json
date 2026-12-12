@@ -1,5 +1,77 @@
 [
   {
+    "id": "si2026",
+    "year": 2026,
+    "month": 12,
+    "category": "domestic",
+    "language": "ja",
+    "title": "太陽光発電型自律移動水上ロボットにおけるバッテリ残量に基づく動的戦略切替と消費電力検証",
+    "authors": "藤井康之, 李周浩",
+    "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 1B3-11",
+    "peerReviewed": false,
+    "note": "ポスター発表"
+  },
+  {
+    "id": "si2026-2a3-14",
+    "year": 2026,
+    "month": 12,
+    "category": "domestic",
+    "language": "ja",
+    "title": "VLMを活用した人と物体の時空間的なインタラクションの解釈に基づく過去シーン検索",
+    "authors": "石田隼也, 石川紗奈, 藤井康之, 島田伸敬",
+    "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 2A3-14",
+    "peerReviewed": false,
+    "coauthor": true
+  },
+  {
+    "id": "si2026-2b3-09",
+    "year": 2026,
+    "month": 12,
+    "category": "domestic",
+    "language": "ja",
+    "title": "肘関節の角度依存抵抗特性を模擬する関節機構の開発",
+    "authors": "杉山七海, 藤井康之, 細田侑也, 李周浩",
+    "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 2B3-09",
+    "peerReviewed": false,
+    "coauthor": true
+  },
+  {
+    "id": "si2026-3c5-02",
+    "year": 2026,
+    "month": 12,
+    "category": "domestic",
+    "language": "ja",
+    "title": "状態遷移制約に基づく軌道射影を導入したラグランジアン回帰による操作対象の動力学的特性モデリング",
+    "authors": "三井悠生, 藤井康之, 森佳樹, 島田伸敬",
+    "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 3C5-02",
+    "peerReviewed": false,
+    "coauthor": true
+  },
+  {
+    "id": "si2026-3c5-14",
+    "year": 2026,
+    "month": 12,
+    "category": "domestic",
+    "language": "ja",
+    "title": "拡散モデルアダプターの逆伝播に基づく生成的視覚サーボ：PSOによる高速化",
+    "authors": "ZHU Junjie, 島田伸敬, 藤井康之, 森佳樹",
+    "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 3C5-14",
+    "peerReviewed": false,
+    "coauthor": true
+  },
+  {
+    "id": "si2026-3d5-12",
+    "year": 2026,
+    "month": 12,
+    "category": "domestic",
+    "language": "ja",
+    "title": "イベントカメラを用いた高速視触覚センサのための点過程に基づく変位場推定",
+    "authors": "橋本爽颯, 藤井康之, 森佳樹, 島田伸敬",
+    "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 3D5-12",
+    "peerReviewed": false,
+    "coauthor": true
+  },
+  {
     "id": "conference_non_peer_reviewed-2026-06",
     "year": 2026,
     "month": 8,

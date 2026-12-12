@@ -21,6 +21,7 @@ const citations: Record<string, EnglishCitation> = {
   'robomech2025-ros2-tracking': ['Improvement of Human Tracking Method Utilizing Distributed Processing in a ROS2 Environment within an Intelligent Space', `Kakeru Minesaki, ${tran}`, 'ROBOMECH 2025, Yamagata, 2A1-J08'],
   'robomech2025-object-logging': ['Detection and Logging of Moving Objects in Intelligent Spaces', `Kaito Kawai, ${tran}`, 'ROBOMECH 2025, Yamagata, 2A1-J09'],
   robomech2026: ['Survey and performance evaluation of waterproofing methods for RC servo motor connectors', `${fujii}, Yoshiki Mori, Joo-Ho Lee`, 'ROBOMECH 2026, Fukuoka'],
+  si2026: ['Dynamic strategy switching based on battery level and power consumption evaluation for a solar-powered autonomous surface robot', `${fujii}, Joo-Ho Lee`, '27th SICE System Integration Division Annual Conference (SI2026), Osaka'],
   si2025: ['Field evaluation of the mobility of a surface robot with a shape-changing mechanism', `${fujii}, Joo-Ho Lee`, '26th SICE System Integration Division Annual Conference (SI2025), Hiroshima'],
   robomech2025: ['A humanoid device for measuring nursing care motions to support skills training', tran, 'ROBOMECH 2025, Yamagata'],
   si2024: ['Simulation-based evaluation of the mobility of a surface robot with a shape-changing mechanism', tran, '25th SICE System Integration Division Annual Conference (SI2024), Iwate'],
