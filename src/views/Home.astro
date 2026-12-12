@@ -11,7 +11,7 @@ const href = (section: Parameters<typeof page>[0]) => page(section, language);
 const name = t(profile.name, profile.nameEn);
 const title = t(`${profile.name}｜立命館大学・水上ロボット研究`, `${profile.nameEn} | Surface Robotics at Ritsumeikan University`);
 const summary = t(profile.summary, 'I develop small autonomous surface robots to monitor water quality and ecological change over time. I use Lake Biwa as a field site to test how robots can hold position in wind and waves and travel efficiently between monitoring locations.');
-const linkLabels = ['researchmap', 'Ritsumeikan University Researcher Database', 'Interaction Laboratory', 'Advanced Intelligent System Laboratory', 'ORCID'];
+const linkLabels = ['researchmap', 'Ritsumeikan University Researcher Database', 'Interaction Laboratory (Shimada Lab, Ritsumeikan University)', 'Advanced Intelligent System Laboratory (Lee Lab, Ritsumeikan University)', 'ORCID'];
 const label = (index: number) => t(profile.links[index].label, linkLabels[index]);
 const featured = ['ur2026', 'sii2026', 'iros2022', 'advanced-robotics-2022'].map((id) => publications.find((item) => item.id === id)!);
 ---

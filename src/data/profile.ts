@@ -16,8 +16,8 @@ export const profile = {
   links: [
     { label: 'researchmap', url: 'https://researchmap.jp/fujiyasu' },
     { label: '立命館大学 教員データベース', url: 'https://research-db.ritsumei.ac.jp/rithp/KgApp/k03/resid/S002645' },
-    { label: 'インタラクション研究室', url: 'https://i.ci.ritsumei.ac.jp/wp/' },
-    { label: 'Advanced Intelligent System研究室', url: 'https://aislab.org/' },
+    { label: 'インタラクション研究室（立命館大学情報理工学部，島田研究室）', url: 'https://i.ci.ritsumei.ac.jp/wp/' },
+    { label: 'Advanced Intelligent System研究室（立命館大学情報理工学部，李研究室）', url: 'https://aislab.org/' },
     { label: 'ORCID', url: 'https://orcid.org/0000-0001-8958-7124' },
   ],
   legacy,
