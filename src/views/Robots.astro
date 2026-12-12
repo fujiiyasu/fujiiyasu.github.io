@@ -21,10 +21,10 @@ const summary = t('水上の環境観測に向けて開発した機体と、琵�
         <div class="robot-info">
           <h2 lang="en">{robot.name}</h2><p class="robot-type">{t(robot.type, robot.typeEn)}</p><p>{t(robot.description, robot.descriptionEn)}</p>
           <div class="actions">
-            <a href={`https://www.youtube.com/watch?v=${robot.video}`}>{t('デモ動画（YouTube）', 'Demo (YouTube)')}</a>
+            {robot.video && <a href={`https://www.youtube.com/watch?v=${robot.video}`}>{t('デモ動画（YouTube）', 'Demo (YouTube)')}</a>}
             <a href={`${page('research', language)}#${robot.topic}`}>{t('関連研究', 'Related research')}</a>
           </div>
-          {!filePreview && <details class="video-details" data-video={robot.video}>
+          {!filePreview && robot.video && <details class="video-details" data-video={robot.video}>
             <summary>{t('このページで動画を再生', 'Play here')}</summary>
             <div class="video-player" data-player data-title={t(`${robot.name} デモ動画`, `${robot.name} demonstration`)}></div>
           </details>}

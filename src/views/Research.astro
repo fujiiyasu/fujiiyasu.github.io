@@ -10,6 +10,9 @@ const title = t('水上ロボットによる長期環境観測', 'Surface robots
 const summary = t('琵琶湖をフィールドに、水質や生態の変化を長期的に追うための水上観測システムを開発しています。観測地点に留まる定点維持と、複数の地点を移動する巡回観測を、一台のロボットで行うことを目指しています。', 'I develop robotic systems for long-term monitoring of water quality and ecological change on Lake Biwa. The goal is to use one robot both to hold position at a sampling site and to travel between several sites.');
 const content = topics.map((topic) => language === 'en' ? { ...topic, ...topicsEnglish[topic.id] } : topic);
 const iros = publications.find((item) => item.id === 'iros2022')!;
+const relatedPapers: Record<string, { id: string; label: string }[]> = {
+  solar: [{ id: 'ur2026', label: 'UR2026' }, { id: 'robomech2026', label: 'ROBOMECH 2026' }],
+};
 ---
 <Site title={t('研究', 'Research')} description={summary} section="research" language={language}>
   <section class="shell page-intro">
@@ -21,6 +24,9 @@ const iros = publications.find((item) => item.id === 'iros2022')!;
       <section class="topic" id={topic.id}>
         <div>
           <h2>{topic.title}</h2><p>{topic.detail}</p><a href={`${page('robots', language)}#${topic.robot}`}>{topic.robotName}</a>
+          {relatedPapers[topic.id] && (
+            <p class="topic-papers">{t('関連論文：', 'Related papers: ')}{relatedPapers[topic.id].map((paper, index) => <>{index > 0 && t('、', ', ')}<a href={`${page('publications', language)}#${paper.id}`}>{paper.label}</a></>)}</p>
+          )}
           {topic.id === 'station-keeping' && (
             <section class="topic-result" id="iros2022" aria-labelledby="iros-title">
               <h3 id="iros-title">{t('IROS 2022：定点維持戦略の比較', 'IROS 2022: Comparing station-keeping strategies')}</h3>
