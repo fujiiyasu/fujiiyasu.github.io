@@ -1,210 +1,105 @@
 ---
-
 import Site from '../layouts/Site.astro';
-
 import { categories, publications } from '../data/publications';
-
 import { categoriesEnglish, citationInEnglish } from '../data/publications-en';
-
 import { awards, funding, legacyAwards, profile } from '../data/profile';
-
 import { translated, type Language } from '../site';
 
-
-
 const { language } = Astro.props as { language: Language };
-
 const t = (ja: string, en: string) => translated(language, ja, en);
-
 const categoryLabels = language === 'en' ? categoriesEnglish : categories;
-
 const years = [...new Set(publications.map((item) => item.year))].sort((a, b) => b - a);
-
 const title = t('研究業績', 'Publications');
-
 const description = t('藤井康之の学術論文、国内外の学会発表、研究費と受賞。', 'Journal articles, conference presentations, grants, and awards of Yasuyuki Fujii.');
-
 const fundingEnglish = [
-
   ['Engineering Research Encouragement Grant', 'Hattori Hokokai Foundation'],
-
   ['39th Mazda Research Grant', 'Mazda Foundation'],
-
   ['Sasakawa Scientific Research Grant', 'Japan Science Society'],
-
   ['Support for Pioneering Research Initiated by the Next Generation', 'JST / RARA Student Fellow'],
-
 ];
-
 const awardsEnglish = [
-
   ['Best Presentation Award', 'ROBOMECH 2025'],
-
   ['Outstanding Presentation Award', 'SI2024'],
-
   ['Outstanding Presentation Award', 'SI2023'],
-
   ['Outstanding Research Award', 'Graduate School of Information Science and Engineering, Ritsumeikan University'],
-
   ['Young Presenter Award', 'RSJ2022'],
-
 ];
-
 ---
-
-&lt;Site title={title} description={description} section=&quot;publications&quot; language={language}&gt;
-
-  &lt;section class=&quot;shell page-intro&quot;&gt;
-
-    &lt;h1&gt;{title}&lt;/h1&gt;
-
-    &lt;div class=&quot;jump-links&quot;&gt;&lt;a href=&quot;#funding&quot;&gt;{t(&#39;研究費&#39;, &#39;Funding&#39;)}&lt;/a&gt;&lt;a href=&quot;#awards&quot;&gt;{t(&#39;受賞&#39;, &#39;Awards&#39;)}&lt;/a&gt;&lt;a href={profile.links[0].url}&gt;researchmap&lt;/a&gt;&lt;/div&gt;
-
-  &lt;/section&gt;
-
-  &lt;section class=&quot;shell publications&quot; aria-labelledby=&quot;publication-title&quot;&gt;
-
-    &lt;h2 id=&quot;publication-title&quot;&gt;{t(&#39;論文・発表&#39;, &#39;Papers and presentations&#39;)}&lt;/h2&gt;
-
-    {language === &#39;en&#39; &amp;&amp; &lt;p class=&quot;translation-note&quot;&gt;Japanese entries are shown with their original titles where an English title is unavailable.&lt;/p&gt;}
-
-    &lt;form class=&quot;filters&quot; data-filters role=&quot;search&quot; aria-label={t(&#39;業績の絞り込み&#39;, &#39;Filter publications&#39;)} hidden&gt;
-
-      &lt;label&gt;{t(&#39;キーワード&#39;, &#39;Keyword&#39;)}&lt;input name=&quot;query&quot; type=&quot;search&quot; placeholder={t(&#39;タイトル、著者、学会名など&#39;, &#39;Title, author, or venue&#39;)} /&gt;&lt;/label&gt;
-
-      &lt;label&gt;{t(&#39;種別&#39;, &#39;Type&#39;)}&lt;select name=&quot;category&quot;&gt;&lt;option value=&quot;&quot;&gt;{t(&#39;すべての種別&#39;, &#39;All types&#39;)}&lt;/option&gt;{Object.entries(categoryLabels).map(([key, label]) =&gt; &lt;option value={key}&gt;{label}&lt;/option&gt;)}&lt;/select&gt;&lt;/label&gt;
-
-      &lt;label&gt;{t(&#39;年&#39;, &#39;Year&#39;)}&lt;select name=&quot;year&quot;&gt;&lt;option value=&quot;&quot;&gt;{t(&#39;すべての年&#39;, &#39;All years&#39;)}&lt;/option&gt;{years.map((year) =&gt; &lt;option value={year}&gt;{year}&lt;/option&gt;)}&lt;/select&gt;&lt;/label&gt;
-
-      &lt;label&gt;{t(&#39;著者区分&#39;, &#39;Author role&#39;)}&lt;select name=&quot;authorship&quot;&gt;&lt;option value=&quot;&quot;&gt;{t(&#39;すべて&#39;, &#39;All roles&#39;)}&lt;/option&gt;&lt;option value=&quot;first&quot;&gt;{t(&#39;筆頭著者&#39;, &#39;First author&#39;)}&lt;/option&gt;&lt;option value=&quot;coauthor&quot;&gt;{t(&#39;共著（筆頭以外）&#39;, &#39;Non-first author&#39;)}&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
-
-      &lt;button type=&quot;reset&quot;&gt;{t(&#39;クリア&#39;, &#39;Clear&#39;)}&lt;/button&gt;
-
-    &lt;/form&gt;
-
-    &lt;p class=&quot;result-count&quot; data-result data-format={t(&#39;{n} 件 / {total} 件&#39;, &#39;{n} of {total} results&#39;)} aria-live=&quot;polite&quot;&gt;{t(`${publications.length} 件`, `${publications.length} results`)}&lt;/p&gt;
-
-    &lt;ol class=&quot;publication-list&quot;&gt;
-
-      {publications.map((original) =&gt; {
-
+<Site title={title} description={description} section="publications" language={language}>
+  <section class="shell page-intro">
+    <h1>{title}</h1>
+    <div class="jump-links"><a href="#funding">{t('研究費', 'Funding')}</a><a href="#awards">{t('受賞', 'Awards')}</a><a href={profile.links[0].url}>researchmap</a></div>
+  </section>
+  <section class="shell publications" aria-labelledby="publication-title">
+    <h2 id="publication-title">{t('論文・発表', 'Papers and presentations')}</h2>
+    {language === 'en' && <p class="translation-note">Japanese entries are shown with their original titles where an English title is unavailable.</p>}
+    <form class="filters" data-filters role="search" aria-label={t('業績の絞り込み', 'Filter publications')} hidden>
+      <label>{t('キーワード', 'Keyword')}<input name="query" type="search" placeholder={t('タイトル、著者、学会名など', 'Title, author, or venue')} /></label>
+      <label>{t('種別', 'Type')}<select name="category"><option value="">{t('すべての種別', 'All types')}</option>{Object.entries(categoryLabels).map(([key, label]) => <option value={key}>{label}</option>)}</select></label>
+      <label>{t('年', 'Year')}<select name="year"><option value="">{t('すべての年', 'All years')}</option>{years.map((year) => <option value={year}>{year}</option>)}</select></label>
+      <label>{t('著者区分', 'Author role')}<select name="authorship"><option value="">{t('すべて', 'All roles')}</option><option value="first">{t('筆頭著者', 'First author')}</option><option value="coauthor">{t('共著（筆頭以外）', 'Non-first author')}</option></select></label>
+      <button type="reset">{t('クリア', 'Clear')}</button>
+    </form>
+    <p class="result-count" data-result data-format={t('{n} 件 / {total} 件', '{n} of {total} results')} aria-live="polite">{t(`${publications.length} 件`, `${publications.length} results`)}</p>
+    <ol class="publication-list">
+      {publications.map((original) => {
         const english = citationInEnglish(original);
-
-        const item = language === &#39;en&#39; ? english : original;
-
-        const other = language === &#39;en&#39; ? original : english;
-
-        return &lt;li class=&quot;publication&quot; id={item.id} data-record data-year={item.year} data-kind={item.category} data-authorship={item.coauthor ? &#39;coauthor&#39; : &#39;first&#39;} data-other-text={`${other.title} ${other.authors} ${other.venue}`}&gt;
-
-          &lt;div class=&quot;publication-time&quot;&gt;&lt;time datetime={item.month ? `${item.year}-${String(item.month).padStart(2, &#39;0&#39;)}` : `${item.year}`}&gt;{item.year}&lt;/time&gt;&lt;/div&gt;
-
-          &lt;div&gt;
-
-            &lt;span class=&quot;tag&quot;&gt;{categoryLabels[item.category]}{item.coauthor &amp;&amp; ` · ${t(&#39;共著&#39;, &#39;Non-first author&#39;)}`}&lt;/span&gt;
-
-            &lt;h3 lang={item.language}&gt;{item.pdfUrl ? &lt;a href={item.pdfUrl} target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;{item.title}&lt;/a&gt; : item.title}&lt;/h3&gt;
-
-            &lt;p lang={item.language}&gt;{item.authors}&lt;/p&gt;
-
-            &lt;p&gt;&lt;span lang={/[ぁ-んァ-ン一-龯]/u.test(item.venue) ? &#39;ja&#39; : &#39;en&#39;}&gt;{item.venue}&lt;/span&gt;{item.note &amp;&amp; ` · ${item.note}`}{item.peerReviewed &amp;&amp; ` · ${t(&#39;査読あり&#39;, &#39;Peer reviewed&#39;)}`}&lt;/p&gt;
-
-            {item.doi &amp;&amp; &lt;a class=&quot;doi&quot; href={`https://doi.org/${item.doi}`}&gt;{item.doi.startsWith(&#39;10.48550/arXiv.&#39;) ? `arXiv ${item.doi.split(&#39;arXiv.&#39;)[1]}` : `DOI ${item.doi}`}&lt;/a&gt;}
-
-          &lt;/div&gt;
-
-        &lt;/li&gt;;
-
+        const item = language === 'en' ? english : original;
+        const other = language === 'en' ? original : english;
+        return <li class="publication" id={item.id} data-record data-year={item.year} data-kind={item.category} data-authorship={item.coauthor ? 'coauthor' : 'first'} data-other-text={`${other.title} ${other.authors} ${other.venue}`}>
+          <div class="publication-time"><time datetime={item.month ? `${item.year}-${String(item.month).padStart(2, '0')}` : `${item.year}`}>{item.year}</time></div>
+          <div>
+            <span class="tag">{categoryLabels[item.category]}{item.coauthor && ` · ${t('共著', 'Non-first author')}`}</span>
+            <h3 lang={item.language}>{item.pdfUrl ? <a href={item.pdfUrl} target="_blank" rel="noopener noreferrer">{item.title}</a> : item.title}</h3>
+            <p lang={item.language}>{item.authors}</p>
+            <p><span lang={/[ぁ-んァ-ン一-龯]/u.test(item.venue) ? 'ja' : 'en'}>{item.venue}</span>{item.note && ` · ${item.note}`}{item.peerReviewed && ` · ${t('査読あり', 'Peer reviewed')}`}</p>
+            {item.doi && <a class="doi" href={`https://doi.org/${item.doi}`}>{item.doi.startsWith('10.48550/arXiv.') ? `arXiv ${item.doi.split('arXiv.')[1]}` : `DOI ${item.doi}`}</a>}
+          </div>
+        </li>;
       })}
-
-    &lt;/ol&gt;
-
-    &lt;p class=&quot;empty-result&quot; data-empty hidden&gt;{t(&#39;条件に一致する業績がありません。キーワードや絞り込み条件を変更してください。&#39;, &#39;No publications match. Try another keyword or change the filters.&#39;)}&lt;/p&gt;
-
-  &lt;/section&gt;
-
-  &lt;section class=&quot;shell section details-grid&quot; aria-label={t(&#39;研究費・受賞&#39;, &#39;Funding and awards&#39;)}&gt;
-
-    &lt;div id=&quot;funding&quot;&gt;&lt;h2&gt;{t(&#39;主な研究費&#39;, &#39;Selected funding&#39;)}&lt;/h2&gt;&lt;dl class=&quot;data-list&quot;&gt;{funding.map((row, index) =&gt; &lt;div&gt;&lt;dt&gt;{row.period}&lt;/dt&gt;&lt;dd&gt;{t(row.title, fundingEnglish[index][0])}&lt;small&gt;{t(row.body, fundingEnglish[index][1])}&lt;/small&gt;&lt;/dd&gt;&lt;/div&gt;)}&lt;/dl&gt;&lt;/div&gt;
-
-    &lt;div id=&quot;awards&quot;&gt;&lt;h2&gt;{t(&#39;受賞&#39;, &#39;Awards&#39;)}&lt;/h2&gt;&lt;dl class=&quot;data-list&quot;&gt;{awards.map((row, index) =&gt; &lt;div&gt;&lt;dt&gt;{t(row.period, row.period.replace(&#39;年度&#39;, &#39; (FY)&#39;))}&lt;/dt&gt;&lt;dd&gt;{t(row.title, awardsEnglish[index][0])}&lt;small&gt;{t(row.body, awardsEnglish[index][1])}&lt;/small&gt;&lt;/dd&gt;&lt;/div&gt;)}&lt;/dl&gt;&lt;/div&gt;
-
-    &lt;a href={legacyAwards} hreflang=&quot;ja&quot;&gt;{t(&#39;研究費・奨学金・受賞の詳細&#39;, &#39;Full list of funding, scholarships, and awards (Japanese)&#39;)}&lt;/a&gt;
-
-  &lt;/section&gt;
-
-  &lt;script&gt;
-
-    const form = document.querySelector&lt;HTMLFormElement&gt;(&#39;[data-filters]&#39;);
-
-    const result = document.querySelector&lt;HTMLElement&gt;(&#39;[data-result]&#39;);
-
-    const empty = document.querySelector&lt;HTMLElement&gt;(&#39;[data-empty]&#39;);
-
-    const records = Array.from(document.querySelectorAll&lt;HTMLElement&gt;(&#39;[data-record]&#39;));
-
-
+    </ol>
+    <p class="empty-result" data-empty hidden>{t('条件に一致する業績がありません。キーワードや絞り込み条件を変更してください。', 'No publications match. Try another keyword or change the filters.')}</p>
+  </section>
+  <section class="shell section details-grid" aria-label={t('研究費・受賞', 'Funding and awards')}>
+    <div id="funding"><h2>{t('主な研究費', 'Selected funding')}</h2><dl class="data-list">{funding.map((row, index) => <div><dt>{row.period}</dt><dd>{t(row.title, fundingEnglish[index][0])}<small>{t(row.body, fundingEnglish[index][1])}</small></dd></div>)}</dl></div>
+    <div id="awards"><h2>{t('受賞', 'Awards')}</h2><dl class="data-list">{awards.map((row, index) => <div><dt>{t(row.period, row.period.replace('年度', ' (FY)'))}</dt><dd>{t(row.title, awardsEnglish[index][0])}<small>{t(row.body, awardsEnglish[index][1])}</small></dd></div>)}</dl></div>
+    <a href={legacyAwards} hreflang="ja">{t('研究費・奨学金・受賞の詳細', 'Full list of funding, scholarships, and awards (Japanese)')}</a>
+  </section>
+  <script>
+    const form = document.querySelector<HTMLFormElement>('[data-filters]');
+    const result = document.querySelector<HTMLElement>('[data-result]');
+    const empty = document.querySelector<HTMLElement>('[data-empty]');
+    const records = Array.from(document.querySelectorAll<HTMLElement>('[data-record]'));
 
     if (form && result && empty) {
-
       const query = form.elements.namedItem('query') as HTMLInputElement;
-
       const kind = form.elements.namedItem('category') as HTMLSelectElement;
-
       const year = form.elements.namedItem('year') as HTMLSelectElement;
-
       const authorship = form.elements.namedItem('authorship') as HTMLSelectElement;
-
       const normalize = (value: string) => value.normalize('NFKC').toLowerCase();
-
       const search = records.map((row) => ({ row, text: normalize(`${row.textContent ?? ''} ${row.dataset.otherText ?? ''}`) }));
 
-
-
       function update() {
-
         const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
-
         let matches = 0;
-
         for (const { row, text } of search) {
-
           const shown = (!kind.value || row.dataset.kind === kind.value)
-
             && (!year.value || row.dataset.year === year.value)
-
             && (!authorship.value || row.dataset.authorship === authorship.value)
-
             && words.every((word) => text.includes(word));
-
           row.hidden = !shown;
-
           if (shown) matches++;
-
         }
-
         result!.textContent = (result!.dataset.format ?? '{n} / {total}').replace('{n}', String(matches)).replace('{total}', String(records.length));
-
         empty!.hidden = matches > 0;
-
       }
 
-
-
       form.hidden = false;
-
       form.addEventListener('submit', (event) => event.preventDefault());
-
       form.addEventListener('input', update);
-
       form.addEventListener('change', update);
-
       form.addEventListener('reset', () => requestAnimationFrame(update));
-
       update();
-
     }
-
-  &lt;/script&gt;
-
-&lt;/Site&gt;
-
+  </script>
+</Site>
