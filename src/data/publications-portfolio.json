@@ -9,7 +9,8 @@
     "authors": "藤井康之, 李周浩",
     "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 1B3-11",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1eFZIaMxBp2PFEkMKzylDhqB_ZpEoIm2R/view?usp=drivesdk"
   },
   {
     "id": "si2026-2a3-14",
@@ -21,7 +22,8 @@
     "authors": "石田隼也, 石川紗奈, 藤井康之, 島田伸敬",
     "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 2A3-14",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1w6pqAzo1kjoClXBimqnsqW37-eCOYg5o/view?usp=drivesdk"
   },
   {
     "id": "si2026-2b3-09",
@@ -33,7 +35,8 @@
     "authors": "杉山七海, 藤井康之, 細田侑也, 李周浩",
     "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 2B3-09",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1fJtgWjRrSUfZqcRa34LAit8JwFlzRkMr/view?usp=drivesdk"
   },
   {
     "id": "si2026-3c5-02",
@@ -45,7 +48,8 @@
     "authors": "三井悠生, 藤井康之, 森佳樹, 島田伸敬",
     "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 3C5-02",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1mbiQx0J0lrU71BS8XepVZ47R35r1FQQq/view?usp=drivesdk"
   },
   {
     "id": "si2026-3c5-14",
@@ -57,7 +61,8 @@
     "authors": "ZHU Junjie, 島田伸敬, 藤井康之, 森佳樹",
     "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 3C5-14",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/10DuW9DO02zDnl_egjYBzR7oQuDNRuqDt/view?usp=drivesdk"
   },
   {
     "id": "si2026-3d5-12",
@@ -69,7 +74,8 @@
     "authors": "橋本爽颯, 藤井康之, 森佳樹, 島田伸敬",
     "venue": "第27回計測自動制御学会システムインテグレーション部門講演会, 大阪, 12月, 3D5-12",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/19M8fKrcE8rqWeYawbqh6VzimRswpD-uT/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2026-06",
@@ -81,7 +87,8 @@
     "authors": "森雅史, 藤井康之, 島田伸敬",
     "venue": "第29回画像の認識・理解シンポジウム（MIRU2026）, 長崎, 8月, IS2-186",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1DzF79a7CDn0504pZnMhWjKxOO_EcNn7T/view?usp=drivesdk"
   },
   {
     "id": "ur2026",
@@ -93,7 +100,8 @@
     "authors": "Y. Fujii, Joo-Ho Lee",
     "venue": "2026 23rd International Conference on Ubiquitous Robots (UR2026), Osaka, Jul, pp.504-509",
     "peerReviewed": true,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1CB6cIAHcki6ZWoHUJEMAtHwVixlrq3yl/view?usp=drivesdk"
   },
   {
     "id": "conference_peer_reviewed-2026-02",
@@ -105,7 +113,8 @@
     "authors": "Ishida Shunya, Fujii Yasuyuki, Shimada Nobutaka",
     "venue": "2026 23rd International Conference on Ubiquitous Robots (UR2026), Osaka, Jul, pp.177-182",
     "peerReviewed": true,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1mz0RVdXIOBcJDwvQevLSTkxWLNO6l1rO/view?usp=drivesdk"
   },
   {
     "id": "conference_peer_reviewed-2026-03",
@@ -117,7 +126,8 @@
     "authors": "Sonohara Shunki, Fujii Yasuyuki, Mori Yoshiki, Shimada Nobutaka",
     "venue": "2026 23rd International Conference on Ubiquitous Robots (UR2026), Osaka, Jul, pp.397-402",
     "peerReviewed": true,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1utAW6Dx0Sof86yjkWKn_HP-C0fJvwyPO/view?usp=drivesdk"
   },
   {
     "id": "conference_peer_reviewed-2026-04",
@@ -129,7 +139,8 @@
     "authors": "Hashimoto Sosa, Fujii Yasuyuki, Mori Yoshiki, Shimada Nobutaka",
     "venue": "2026 23rd International Conference on Ubiquitous Robots (UR2026), Osaka, Jul, pp.591-596",
     "peerReviewed": true,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1shvFDltOeiPwDFQHl06N-h2yscIjEvcE/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2026-01",
@@ -141,7 +152,8 @@
     "authors": "苑原駿希, 藤井康之, 島田伸敬, 森佳樹",
     "venue": "ロボット・メカトロニクス講演会-2026, 福岡, 6月-7月, 1A2-F11",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/10c9-eVc-mLrSXJATXS3AHt4p8ppHmRdZ/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2026-02",
@@ -153,7 +165,8 @@
     "authors": "ZHU Junjie, 藤井康之, 島田伸敬, 森佳樹",
     "venue": "ロボット・メカトロニクス講演会-2026, 福岡, 6月-7月, 2A1-O03",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1kGLBwXfUpcmQtbtt77yH-L2HNNOLUfrQ/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2026-03",
@@ -165,7 +178,8 @@
     "authors": "石田隼也, 藤井康之, 島田伸敬",
     "venue": "ロボット・メカトロニクス講演会-2026, 福岡, 6月-7月, 1P1-H11",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1VC3LlR9jxCAFnrIHV7upCZ-Luf-jY4bj/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2026-04",
@@ -177,7 +191,8 @@
     "authors": "橋本爽颯, 藤井康之, 森佳樹, 島田伸敬",
     "venue": "ロボット・メカトロニクス講演会-2026, 福岡, 6月-7月, 2A1-O04",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1FYitHVyZ1cBeuNEQJg8d3UBDULVRiEX1/view?usp=drivesdk"
   },
   {
     "id": "robomech2026",
@@ -189,7 +204,8 @@
     "authors": "藤井康之, 森佳樹, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2026, 福岡, 6月-7月，2A1-W04",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1bx9tuQ9O9L8oj57R_BDgZyO17P9gggX9/view?usp=drivesdk"
   },
   {
     "id": "sii2026",
@@ -201,7 +217,8 @@
     "authors": "Y. Fujii, Joo-Ho Lee",
     "venue": "2026 IEEE/SICE International Symposium on System Integration (SII2026), Cancun, Jan, pp.1607-1612",
     "peerReviewed": true,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1YNbyHkuyJFqIcjcJCAZ8753yaRl3gSxE/view?usp=drivesdk"
   },
   {
     "id": "si2025",
@@ -213,7 +230,8 @@
     "authors": "藤井康之, 李周浩",
     "venue": "第26回計測自動制御学会システムインテグレーション部門講演会, 広島, 12月",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/17hYJWl5pscssiXvIs2HWaxxHlx5PScQl/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2025-02",
@@ -225,7 +243,8 @@
     "authors": "池上誓哉, 亀田笑加, 藤井康之, 森佳樹, 島田伸敬",
     "venue": "第26回計測自動制御学会システムインテグレーション部門講演会, 広島, 12月, 2B3-17",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1Z_g2z_cvKbFi8VMkx_YtA6qEMg9fRE8q/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2025-03",
@@ -237,7 +256,8 @@
     "authors": "三井悠生, 藤井康之, 森佳樹, 島田伸敬",
     "venue": "第26回計測自動制御学会システムインテグレーション部門講演会, 広島, 12月, 3A2-15",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1RHjufYnAuztEuuhwmSWOqHg28LOm19hB/view?usp=drivesdk"
   },
   {
     "id": "conference_peer_reviewed-2025-01",
@@ -249,7 +269,8 @@
     "authors": "Bui Bach-Thuan, Bui Huy-Hoang, Fujii Yasuyuki, Tran Dinh-Tuan, Lee Joo-Ho",
     "venue": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025), Hangzhou, Oct, pp.12892-12899",
     "peerReviewed": true,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1_i1JHg1f7A8hH_bEm_hfW1BUYW50oaYM/view?usp=drivesdk"
   },
   {
     "id": "conference_peer_reviewed-2025-02",
@@ -261,7 +282,8 @@
     "authors": "Yoshida Shu, Gupta Kishan Kesari, Fujii Yasuyuki, Tran Dinh Tuan, Lee Joo-Ho",
     "venue": "2025 22nd International Conference on Ubiquitous Robots (UR2025), College Station, Jun-Jul, pp.498-505",
     "peerReviewed": true,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1-LHDs_x_lySnzU5nx82mBOm7XT-A3Ctl/view?usp=drivesdk"
   },
   {
     "id": "conference_peer_reviewed-2025-03",
@@ -273,7 +295,8 @@
     "authors": "Matsushita Yuki, Gupta Kishan Kesari, Fujii Yasuyuki, Tran Dinh Tuan, Lee Joo-Ho",
     "venue": "2025 22nd International Conference on Ubiquitous Robots (UR2025), College Station, Jun-Jul, pp.444-450",
     "peerReviewed": true,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1HGTepkOI14f2b8079coi_c2qi17UVwsv/view?usp=drivesdk"
   },
   {
     "id": "icra2025",
@@ -286,7 +309,8 @@
     "venue": "ICRA 2025 Workshop on REaCT: Robotics for Environmental and Climate Assessment, Atlanta, May",
     "doi": "10.48550/arXiv.2508.08303",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1-ANIDNumJmG81QTj71FMBjZS3H7mQzCd/view?usp=drivesdk"
   },
   {
     "id": "robomech2025",
@@ -298,7 +322,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A1-E12",
     "peerReviewed": false,
-    "note": "ポスター発表・ベストプレゼンテーション表彰"
+    "note": "ポスター発表・ベストプレゼンテーション表彰",
+    "pdfUrl": "https://drive.google.com/file/d/18iCSBeoNfoT1Ze8ivNF9I3Hc-lxjE8Wf/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2025-06",
@@ -310,7 +335,8 @@
     "authors": "PARK Junwoo, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 1A2-E11",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1ZR6pG2HeubWMcvPJH3CMSMvJswUWu6qM/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2025-07",
@@ -322,7 +348,8 @@
     "authors": "鈴木優介, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2P1-B10",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/18DmAkDRXLyPDbJbnrI3TROHIvj3N3n0Q/view?usp=drivesdk"
   },
   {
     "id": "robomech2025-mobile-module",
@@ -335,7 +362,8 @@
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A1-I09",
     "doi": "10.1299/jsmermd.2025.2A1-I09",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/15UOPMvqqWeJkJ7-N1k1HJoRJFRm8pia-/view?usp=drivesdk"
   },
   {
     "id": "robomech2025-object-logging",
@@ -348,7 +376,8 @@
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A1-J09",
     "doi": "10.1299/jsmermd.2025.2A1-J09",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1Sfn6QjT3qigPEgVpuAkEdstBZLUK-R7e/view?usp=drivesdk"
   },
   {
     "id": "robomech2025-ros2-tracking",
@@ -361,7 +390,8 @@
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A1-J08",
     "doi": "10.1299/jsmermd.2025.2A1-J08",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1cIReI9SB2AWR9luHnji2y8qwYwzMVtvi/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2025-11",
@@ -373,7 +403,8 @@
     "authors": "松下優希, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A2-F12",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1VObehbkRbE1CJ6CT2XP6nswp8I_cbqw-/view?usp=drivesdk"
   },
   {
     "id": "robomech2025-mobile-interaction",
@@ -386,7 +417,8 @@
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A1-I06",
     "doi": "10.1299/jsmermd.2025.2A1-I06",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/14ES9MdinN1CHrijPM8AeDq5kqzGD7AxX/view?usp=drivesdk"
   },
   {
     "id": "robomech2025-ispace",
@@ -399,7 +431,8 @@
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A1-I10",
     "doi": "10.1299/jsmermd.2025.2A1-I10",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/190LbiPSDVli4OfuiJblxgE9ndhGze1Op/view?usp=drivesdk"
   },
   {
     "id": "robomech2025-thermal",
@@ -412,7 +445,8 @@
     "venue": "ロボット・メカトロニクス講演会-2025, 山形, 5月, 2A1-I05",
     "doi": "10.1299/jsmermd.2025.2A1-I05",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1i4F0lxDAxVhn4fWLXqrMOndl48LVVPI1/view?usp=drivesdk"
   },
   {
     "id": "si2024",
@@ -424,7 +458,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第25回計測自動制御学会システムインテグレーション部門講演会, 岩手, 12月, 3E2-11",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1YdzrzMRGzvNAl3jNbgKu6C4Uln1AuowD/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-02",
@@ -436,7 +471,8 @@
     "authors": "吉田集, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第25回計測自動制御学会システムインテグレーション部門講演会, 12月, 3C4-08",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1SLa0Vfk_QGJSBHbtSgen3NzySVXxVsPl/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-03",
@@ -448,7 +484,8 @@
     "authors": "峯崎翔琉, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第25回計測自動制御学会システムインテグレーション部門講演会, 12月, 3C5-05",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1gFwWwvlcenERneGiMdpDPgqh3-1m6Ijc/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-04",
@@ -460,7 +497,8 @@
     "authors": "古川拳士郎, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第25回計測自動制御学会システムインテグレーション部門講演会, 12月, 3G1-11",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1nWPNo2tonoyBvpHkgs8Dj2PUPzqC1WH1/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-05",
@@ -472,7 +510,8 @@
     "authors": "河原壱樹, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第25回計測自動制御学会システムインテグレーション部門講演会, 12月, 3C4-10",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1spXCvuzswmhvkz5reWMJoIoUpGK1hUqh/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-06",
@@ -485,7 +524,8 @@
     "venue": "第25回計測自動制御学会システムインテグレーション部門講演会, 12月, 3D1-06",
     "peerReviewed": false,
     "coauthor": true,
-    "note": "優秀講演表彰"
+    "note": "優秀講演表彰",
+    "pdfUrl": "https://drive.google.com/file/d/1TRKFoRP5PuHD5CnsoFL2R1J9B7pMdOxE/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-07",
@@ -497,7 +537,8 @@
     "authors": "遠藤優貴, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第25回計測自動制御学会システムインテグレーション部門講演会, 12月, 3A1-02",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1QwccEGzh_2pv7hQVy4ecI_PNXVmiRu4U/view?usp=drivesdk"
   },
   {
     "id": "rsj2024",
@@ -509,7 +550,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第42回日本ロボット学会学術講演会（RSJ2024）, 大阪, 9月, 3G4-05",
     "peerReviewed": false,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1vamDbY_-WBr-BVqGkhupqG5WsO9DE3ja/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-09",
@@ -521,7 +563,8 @@
     "authors": "TRAN Quang Vinh, FUJII Yasuyuki, TRAN Dinh Tuan, LEE Joo-Ho",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 1G4-03",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1Rg8kvoC19-NzO2PXg8UaOLfyyFQUZhZU/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-10",
@@ -533,7 +576,8 @@
     "authors": "NGUYEN Tri Tung Nguyen, FUJII Yasuyuki, TRAN Dinh Tuan, LEE Joo-Ho",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 1G4-02",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1SIgcYq9AgwEyLGMDAYRTtptauFFJt-aI/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-11",
@@ -545,7 +589,8 @@
     "authors": "鈴木優介, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 1J5-01",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1ZRdsRwSeNpVLbEveHRhp_3XiNSLIEe-1/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-12",
@@ -557,7 +602,8 @@
     "authors": "BUI Bach-Thuan, BUI Huy-Hoang, FUJII Yasuyuki, TRAN Dinh Tuan, LEE Joo-Ho",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 1G2-01",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1asiZMq8xd1ZuNaUSJrZMKygeQF8JTCuk/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-13",
@@ -569,7 +615,8 @@
     "authors": "松下優希, 藤井康之, トゥアン ディンチャン, 李周浩",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 2I2-07",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1rgygEYjHpSuWtWLSYeC2Zj35h9h-6_AN/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-14",
@@ -581,7 +628,8 @@
     "authors": "峯崎翔琉, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 1K4-01",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1XPp22_DhEluFNgmMQEh05YB47LdLfMUj/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-15",
@@ -593,7 +641,8 @@
     "authors": "櫻井聖, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 1K4-03",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1Rc6opg8mHVc7g8sfPs3RycvuZgjfQvMg/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-16",
@@ -605,7 +654,8 @@
     "authors": "吉田集, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第42回日本ロボット学会学術講演会予稿集（RSJ2024）, 9月, 1K5-03",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1jcSjXP9VrR_OzU5crgjXBi54YBUbOB8j/view?usp=drivesdk"
   },
   {
     "id": "robomech2024",
@@ -617,7 +667,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2024, 栃木, 5月, 2A1-F07",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/16UhfOlN35ECVpAHHZouu5xf1r6qvHyuA/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-18",
@@ -629,7 +680,8 @@
     "authors": "遠藤優貴, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2024, 栃木, 5月, 1P2-F07",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1c9SjMu7KKeJJPp2W0UcsN-ZQNfaiO13m/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-19",
@@ -641,7 +693,8 @@
     "authors": "錦織勇飛, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2024, 栃木, 5月, 2P2-R05",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1g2T25WZ2nf72-h8Gepxv46cG1hph0Bca/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-20",
@@ -653,7 +706,8 @@
     "authors": "峯崎翔琉, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2024, 栃木, 5月, 2P2-I09",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1ZM9IGp3iJtaP_ZPZXDvsuOECuxmLd_Ez/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-21",
@@ -665,7 +719,8 @@
     "authors": "BUI Huy Hoang, BUI Bach Thuan, TRAN Dinh Tuan, FUJII Yasuyuki, LEE Joo-Ho",
     "venue": "ロボット・メカトロニクス講演会-2024, 栃木, 5月, 1A1-K06",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1QWHHhoALLKuswJoMN-IPePr1CwGhGlgG/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2024-22",
@@ -677,7 +732,8 @@
     "authors": "鈴木優介, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2024, 栃木, 5月, 2A1-O07",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1ficiT_YvIlaY5prhVdYMn7AEpQcBZyI-/view?usp=drivesdk"
   },
   {
     "id": "sii2024",
@@ -689,7 +745,8 @@
     "authors": "Y. Fujii, Dinh Tuan Tran, Joo-Ho Lee",
     "venue": "2024 IEEE/SICE International Symposium on System Integration (SII2024), Ha Long, Jan, pp.1235-1240",
     "peerReviewed": true,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1jwMK3vDcNGur5nS6w39euTuXLfo48O5V/view?usp=drivesdk"
   },
   {
     "id": "si2023",
@@ -701,7 +758,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 新潟, 12月, 1H6-11",
     "peerReviewed": false,
-    "note": "ポスター発表・優秀講演表彰"
+    "note": "ポスター発表・優秀講演表彰",
+    "pdfUrl": "https://drive.google.com/file/d/1hiVyYcMUxpHmrfTu7i0_GnYuSVfK_gxq/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2023-02",
@@ -713,7 +771,8 @@
     "authors": "矢野優貴, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 12月, 2B1-03",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1k8BFLTdclR8Gi0nBKubhy0ieIlD2mbvA/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2023-03",
@@ -725,7 +784,8 @@
     "authors": "平向英知, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 12月, 3C2-12",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1DCrsh7sO-VEvaOV0HtJDup3FtMAG0LzM/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2023-04",
@@ -737,7 +797,8 @@
     "authors": "吉田集, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 12月, 2D4-13",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1vpGwNhsXJb838TzIhiO6yAIgLJ5iDD47/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2023-05",
@@ -749,7 +810,8 @@
     "authors": "児玉遼太郎, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 12月, 3E1-11",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1OEHZ4SekikqXksNtR43MuVuNUG0B88PR/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2023-06",
@@ -762,7 +824,8 @@
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 12月, 2D4-11",
     "peerReviewed": false,
     "coauthor": true,
-    "note": "優秀講演表彰"
+    "note": "優秀講演表彰",
+    "pdfUrl": "https://drive.google.com/file/d/1vZqYd2TdLlz5azYrnGgVFg4Z8VGOOwUo/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2023-07",
@@ -774,7 +837,8 @@
     "authors": "KANG Yihe, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 12月, 3G2-07",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1SCf_V5M1QEp4ZbSb60sMHpRy5aFdr3-t/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2023-08",
@@ -786,7 +850,8 @@
     "authors": "松下優希, 藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第24回計測自動制御学会システムインテグレーション部門講演会, 12月, 1H6-15",
     "peerReviewed": false,
-    "coauthor": true
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1QS_yqYgVuCAMTJZ3Po1fPjnhI6fQIyId/view?usp=drivesdk"
   },
   {
     "id": "haikan2023",
@@ -808,7 +873,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2023, 愛知, 6月, 2P2-C20",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1zHjJLovdYQEDnkJOkBViJjw-QBRJIuSF/view?usp=drivesdk"
   },
   {
     "id": "thesis",
@@ -831,7 +897,8 @@
     "venue": "2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2022), Kyoto, Oct, pp.7137-7144",
     "doi": "10.1109/IROS47612.2022.9982124",
     "peerReviewed": true,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1Aj6Zn8NjUVXgXCHb5BfxWGQv-I5x0d_v/view?usp=drivesdk"
   },
   {
     "id": "rsj2022",
@@ -843,7 +910,8 @@
     "authors": "藤井康之, 鈴木大樹, チャン ディン トゥアン, 李周浩",
     "venue": "第40回日本ロボット学会学術講演会（RSJ2022）, 東京, 9月, 2G3-03",
     "peerReviewed": false,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/170VWMs2b_G-SImW5YsplVwgH-2lnjy5J/view?usp=drivesdk"
   },
   {
     "id": "sil2022",
@@ -866,7 +934,8 @@
     "authors": "Yasuyuki Fujii, Dinh Tuan Tran, Joo-Ho Lee",
     "venue": "Advanced Robotics, vol.36, no.14, pp.700-714",
     "doi": "10.1080/01691864.2022.2078670",
-    "peerReviewed": true
+    "peerReviewed": true,
+    "pdfUrl": "https://drive.google.com/file/d/1lTtppc_gVTaAh2Zq4zBumd88FsWa9hrJ/view?usp=drivesdk"
   },
   {
     "id": "rsj2021",
@@ -878,7 +947,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第39回日本ロボット学会学術講演会（RSJ2021）, 長野（オンライン）, 9月, 1C3-03",
     "peerReviewed": false,
-    "note": "口頭発表・若手講演賞"
+    "note": "口頭発表・若手講演賞",
+    "pdfUrl": "https://drive.google.com/file/d/1sy2OCuKzQz_e_0RhjWA9tU2Db-Vfd7Tw/view?usp=drivesdk"
   },
   {
     "id": "conference_non_peer_reviewed-2021-02",
@@ -902,7 +972,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2021, 大阪（オンライン）, 6月, pp.1-10 (1P1-B10)",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1lfWYIJiieA5I6j_x-5jvLSE6Q0WXgCfH/view?usp=drivesdk"
   },
   {
     "id": "si2020",
@@ -914,7 +985,8 @@
     "authors": "藤井康之, チャン ディン トゥアン, 李周浩",
     "venue": "第21回計測自動制御学会システムインテグレーション部門講演会, 福岡（オンライン）, 12月, 2B1-02",
     "peerReviewed": false,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1g4Y3qxwb76WnzpRgzrFh6XsupX4pPFll/view?usp=drivesdk"
   },
   {
     "id": "ur2020",
@@ -926,7 +998,8 @@
     "authors": "Y. Fujii, K. Harada, H. Yamazoe, Joo-Ho Lee",
     "venue": "17th International Conference on Ubiquitous Robots (UR2020), Kyoto (Online), Jun, pp.494-499",
     "peerReviewed": true,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/14139DhQxZRlQcwIsHwMYb_VUTwp_HNqv/view?usp=drivesdk"
   },
   {
     "id": "jmpr2019",
@@ -938,7 +1011,8 @@
     "authors": "Y. Fujii, H. Yamazoe, Joo-Ho Lee",
     "venue": "The 15th Joint Workshop on Machine Perception and Robotics, Shiga, Oct, P1-12",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1a9pHcaPLzZ1g0bfvnOySMnkSWJBuEX_s/view?usp=drivesdk"
   },
   {
     "id": "rsj2019",
@@ -950,7 +1024,8 @@
     "authors": "藤井康之, 山添大丈, 李周浩",
     "venue": "第37回日本ロボット学会学術講演会（RSJ2019）, 東京, 9月, 3L1-06",
     "peerReviewed": false,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1knBlUL4aNsdsVBo8UHs5WjXSO1OwowoS/view?usp=drivesdk"
   },
   {
     "id": "robomech2019",
@@ -962,7 +1037,8 @@
     "authors": "藤井康之, 山添大丈, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2019, 広島, 6月, 2A2-I04",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1OrNfiWUWqQTHoi8sWY6lqQPzoDJfVNJl/view?usp=drivesdk"
   },
   {
     "id": "sii2019",
@@ -974,7 +1050,8 @@
     "authors": "Y. Fujii, H. Yamazoe, Joo-Ho Lee",
     "venue": "2019 IEEE/SICE International Symposium on System Integration (SII2019), Paris, Jan, pp.572-577",
     "peerReviewed": true,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1kLFcC-AC_VGv0e70BV8qtO-YiKFK-WDP/view?usp=drivesdk"
   },
   {
     "id": "tencon2018",
@@ -986,7 +1063,8 @@
     "authors": "Y. Fujii, H. Yamazoe, Joo-Ho Lee",
     "venue": "TENCON2018 - 2018 IEEE Region 10 Conference, Jeju, Oct, pp.1053-1058",
     "peerReviewed": true,
-    "note": "口頭発表"
+    "note": "口頭発表",
+    "pdfUrl": "https://drive.google.com/file/d/1uE5fWWRgxhoUpgeFtzW9F4VF_9xjOpPq/view?usp=drivesdk"
   },
   {
     "id": "robomech2018",
@@ -998,7 +1076,8 @@
     "authors": "藤井康之, 山添大丈, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2018, 福岡, 6月, 2P2-C11",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1nMwgG8_30E8opmUx8Ftp6l8va_Dy2tHc/view?usp=drivesdk"
   },
   {
     "id": "si2017",
@@ -1010,7 +1089,8 @@
     "authors": "藤井康之, 山添大丈, 李周浩",
     "venue": "第18回計測自動制御学会システムインテグレーション部門講演会, 宮城, 12月, 3A1-06",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1sBnEAq0xSCLc0KflvxIzoKCefLRVaH5r/view?usp=drivesdk"
   },
   {
     "id": "jmpr2017",
@@ -1022,7 +1102,8 @@
     "authors": "Y. Fujii, H. Yamazoe, Joo-Ho Lee",
     "venue": "The 13th Joint Workshop on Machine Perception and Robotics, Beijing, Oct, P1-3",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1lm2Xy10udbLoImFAcYz-lfYD1ZvXmXdE/view?usp=drivesdk"
   },
   {
     "id": "robomech2017",
@@ -1034,6 +1115,7 @@
     "authors": "藤井康之, 山添大丈, 李周浩",
     "venue": "ロボット・メカトロニクス講演会-2017, 福島, 5月, 2P2-H10",
     "peerReviewed": false,
-    "note": "ポスター発表"
+    "note": "ポスター発表",
+    "pdfUrl": "https://drive.google.com/file/d/1-Sq5QJOUAzBy3PTwBF_3xmbk2WYKD85i/view?usp=drivesdk"
   }
 ]

@@ -18,6 +18,7 @@ export type Publication = {
   authors: string;
   venue: string;
   doi?: string;
+  pdfUrl?: string;
   note?: string;
   peerReviewed?: boolean;
   coauthor?: boolean;
