@@ -208,6 +208,33 @@
     "pdfUrl": "https://drive.google.com/file/d/1bx9tuQ9O9L8oj57R_BDgZyO17P9gggX9/view?usp=drivesdk"
   },
   {
+    "id": "robomech2026-2a2-i12",
+    "year": 2026,
+    "month": 6,
+    "category": "domestic",
+    "language": "ja",
+    "title": "光導波路型空気圧駆動柔軟アクチュエータと着脱式光入出力ユニットによる簡易センシング",
+    "authors": "森佳樹, 藤井康之",
+    "venue": "ロボット・メカトロニクス講演会-2026, 福岡, 6月-7月, 2A2-I12",
+    "peerReviewed": false,
+    "coauthor": true,
+    "pdfUrl": "https://drive.google.com/file/d/1V9k_jYQs_bm3V5DfgD-YgJ_u4ca5X0Gh/view?usp=drivesdk"
+  },
+  {
+    "id": "arxiv2026-2603-10373",
+    "year": 2026,
+    "month": 3,
+    "category": "international",
+    "language": "en",
+    "title": "Few-Shot Adaptation to Non-Stationary Environments via Latent Trend Embedding for Robotics",
+    "authors": "Yasuyuki Fujii, Emika Kameda, Hiroki Fukada, Yoshiki Mori, Tadashi Matsuo, Nobutaka Shimada",
+    "venue": "arXiv preprint arXiv:2603.10373 [cs.RO], Mar",
+    "doi": "10.48550/arXiv.2603.10373",
+    "peerReviewed": false,
+    "note": "プレプリント",
+    "pdfUrl": "https://drive.google.com/file/d/1VTwxo8CqlIkcp2RrDuyl1GG0iy5Vl5nP/view?usp=drivesdk"
+  },
+  {
     "id": "sii2026",
     "year": 2026,
     "month": 1,
