@@ -1,6 +1,7 @@
 import { asset } from '../site';
 
 export const photos = {
+  portrait: asset('photos/portrait.png'),
   biwako8: asset('photos/biwako-8.jpg'),
   biwako8Extended: asset('photos/biwako-8-extended.jpg'),
   biwakoX: asset('photos/biwako-x.jpg'),

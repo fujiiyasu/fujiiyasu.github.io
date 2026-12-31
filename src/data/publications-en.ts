@@ -57,5 +57,7 @@ export function citationInEnglish(item: (typeof publications)[number]) {
   const note = item.note?.split('・').map((part) => terms.get(part) ?? part).join(' · ');
   if (!translation) return { ...item, note };
   const [title, authors, venue] = translation;
-  return { ...item, language: 'en' as const, title, authors, venue, note };
+  const code = item.venue.match(/, ((?:pp\.[\d-]+ \()?\d?[A-Z0-9]+-[A-Z]?\d+\)?)$/)?.[1];
+  const place = code && !venue.includes(code) ? `${venue}, ${code}` : venue;
+  return { ...item, language: 'en' as const, title, authors, venue: place, note };
 }

@@ -1,0 +1,47 @@
+---
+import Site from '../layouts/Site.astro';
+import { assistantTeaching, committees, contact, teaching } from '../data/career';
+import { profile } from '../data/profile';
+import { translated, type Language } from '../site';
+
+const { language } = Astro.props as { language: Language };
+const t = (ja: string, en: string) => translated(language, ja, en);
+const title = t('経歴・連絡先', 'Career and contact');
+const description = t('藤井康之の現職、担当科目、委員歴と連絡先。', 'Current position, teaching, committee service, and contact details of Yasuyuki Fujii.');
+const courseGroups = [
+  { id: 'teaching', heading: t('担当科目', 'Teaching'), rows: teaching },
+  { id: 'assistant-teaching', heading: t('TA・ES担当科目', 'Teaching assistant (TA/ES)'), rows: assistantTeaching },
+];
+---
+<Site title={title} description={description} section="career" language={language}>
+  <section class="shell page-intro">
+    <h1>{title}</h1>
+    <div class="jump-links"><a href="#teaching">{t('担当科目', 'Teaching')}</a><a href="#committees">{t('委員歴', 'Committees')}</a><a href="#contact">{t('連絡先', 'Contact')}</a></div>
+  </section>
+  <section class="shell section" aria-labelledby="position">
+    <div class="section-top"><h2 id="position">{t('現職', 'Current position')}</h2></div>
+    <p>{t(`${profile.affiliation} ${profile.role}（${profile.lab}）`, 'Specially Appointed Assistant Professor, College of Information Science and Engineering, Ritsumeikan University (Shimada Laboratory)')}</p>
+  </section>
+  {courseGroups.map((group) => (
+    <section class="shell section" aria-labelledby={group.id}>
+      <div class="section-top"><h2 id={group.id}>{group.heading}</h2></div>
+      <dl class="data-list">
+        {group.rows.map((row) => <div><dt>{t(`${row.year}年度`, `FY${row.year}`)}</dt><dd><ul class="plain-list">{(language === 'en' ? row.coursesEn : row.courses).map((course) => <li>{course}</li>)}</ul></dd></div>)}
+      </dl>
+    </section>
+  ))}
+  <section class="shell section" aria-labelledby="committees">
+    <div class="section-top"><h2 id="committees">{t('委員歴', 'Committee service')}</h2></div>
+    <dl class="data-list">
+      {committees.map((row) => <div><dt>{row.event}</dt><dd>{t(row.role, row.roleEn)}</dd></div>)}
+    </dl>
+  </section>
+  <section class="shell section" aria-labelledby="contact">
+    <div class="section-top"><h2 id="contact">{t('連絡先', 'Contact')}</h2></div>
+    <dl class="data-list">
+      <div><dt>{t('メール', 'Email')}</dt><dd>{contact.email}<small>{t('(at) を @ に置き換えてください', 'Replace (at) with @')}</small></dd></div>
+      <div><dt>{t('電話', 'Phone')}</dt><dd>{t(contact.phone, contact.phoneEn)}<small>{t('情報理工学部', 'College of Information Science and Engineering')}</small></dd></div>
+      <div><dt>{t('所在地', 'Address')}</dt><dd>{t(contact.address, contact.addressEn)}</dd></div>
+    </dl>
+  </section>
+</Site>

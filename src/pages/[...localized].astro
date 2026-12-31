@@ -4,6 +4,7 @@ import Home from '../views/Home.astro';
 import Research from '../views/Research.astro';
 import Publications from '../views/Publications.astro';
 import Robots from '../views/Robots.astro';
+import Career from '../views/Career.astro';
 
 export function getStaticPaths() {
   return languageCodes.flatMap((language) => siteSections.map((section) => ({
@@ -13,6 +14,6 @@ export function getStaticPaths() {
 }
 
 const { section, language } = Astro.props;
-const View = { home: Home, research: Research, publications: Publications, robots: Robots }[section];
+const View = { home: Home, research: Research, publications: Publications, robots: Robots, career: Career }[section];
 ---
 <View language={language} />

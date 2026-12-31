@@ -23,7 +23,7 @@ html[lang='ja'], [lang='ja'] { font-family: var(--japanese); }
 
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; display: grid; grid-template-columns: 176px minmax(0, 1fr); }
-figure, h1, h2, h3, p { margin: 0; }
+figure, h1, h2, h3, h4, p { margin: 0; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2 { color: var(--section-ink); font-weight: 700; }
 a { color: var(--link); text-underline-offset: .19em; text-decoration-thickness: 1px; }
@@ -65,8 +65,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .profile-bio { max-width: 43rem; margin-top: .65rem; line-height: 1.75; }
 .profile-quicklinks, .jump-links, .actions { display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; margin-top: .75rem; font-size: .9rem; }
 .profile-quicklinks { padding: 0; margin-bottom: 0; list-style: none; font-size: .84rem; }
-.profile-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--quiet); }
-.profile-photo figcaption { margin-top: .27rem; color: var(--muted); font-size: .8rem; }
+.profile-photo img { width: 100%; aspect-ratio: 1; object-fit: cover; mix-blend-mode: multiply; }
 .section { margin-block: 1.95rem; }
 .section-top { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .2rem 1rem; padding-bottom: .35rem; margin-bottom: .7rem; border-bottom: 1px solid var(--gold); }
 .section-top h2, .details-grid h2, .publications > h2 { font-size: 1.2rem; line-height: 1.5; }
@@ -80,16 +79,20 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 /* Bibliography and profile details */
 .selected-list, .publication-list, .field-list { margin: 0; padding: 0; list-style: none; }
-.selected-list li, .publication {
+.selected-list li {
   display: grid;
   grid-template-columns: 4rem minmax(0, 1fr);
   gap: .65rem;
   padding: .8rem 0;
   border-bottom: 1px solid var(--rule);
 }
+.publication { padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+.publication-year { margin-top: 1.5rem; }
+.publication-year > h3 { padding-bottom: .3rem; border-bottom: 1px solid var(--gold); color: var(--section-ink); font-size: 1.1rem; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.publication strong { color: var(--ink); }
+.plain-list { margin: 0; padding: 0; list-style: none; }
 .selected-list li:first-child { padding-top: .15rem; }
-.publication:first-child { border-top: 1px solid var(--rule); }
-.year, .publication-time { font-size: .92rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.year { font-size: .92rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .tag { display: block; color: var(--muted); font-size: .77rem; }
 .selected-list li a { display: inline-block; line-height: 1.5; }
 .selected-list li p, .publication p { color: var(--muted); font-size: .88rem; }
@@ -157,7 +160,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .filters button:hover { background: var(--quiet); }
 .result-count { font-size: .85rem; color: var(--muted); margin-block: .68rem; }
 .translation-note { color: var(--muted); font-size: .84rem; margin-top: .3rem; }
-.publication h3 { font-size: 1.04rem; line-height: 1.55; margin-block: .17rem; overflow-wrap: anywhere; }
+.publication h4 { font-size: 1.04rem; line-height: 1.55; margin-block: .17rem; overflow-wrap: anywhere; }
 .publication:target { background: var(--quiet); }
 .doi { display: inline-block; margin-top: .25rem; font-size: .86rem; overflow-wrap: anywhere; }
 .empty-result { padding-block: .75rem 1.25rem; }
@@ -184,8 +187,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 490px) {
   .home-intro { grid-template-columns: 1fr; padding-top: 1.45rem; }
   .page-intro { padding-top: 1.45rem; }
-  .profile-photo { max-width: 17rem; }
-  .profile-photo img { aspect-ratio: 16 / 10; }
+  .profile-photo { max-width: 11rem; }
   .section { margin-block: 1.75rem; }
   .feature-card img { aspect-ratio: 4 / 3; }
   .feature-card figcaption { display: block; }
@@ -193,6 +195,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .details-grid, .topic, .robot-feature { grid-template-columns: 1fr; }
   .data-list > div { grid-template-columns: 6.6rem 1fr; }
   .education-list > div { grid-template-columns: 1fr; gap: .15rem; padding-block: .36rem; }
-  .selected-list li, .publication { grid-template-columns: 2.65rem minmax(0, 1fr); gap: .33rem; }
+  .selected-list li { grid-template-columns: 2.65rem minmax(0, 1fr); gap: .33rem; }
   .field-list li { flex-wrap: wrap; }
 }

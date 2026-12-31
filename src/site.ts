@@ -2,7 +2,7 @@ export const filePreview = import.meta.env.PUBLIC_FILE_PREVIEW === '1';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 export const languageCodes = ['ja', 'en'] as const;
-export const siteSections = ['home', 'research', 'publications', 'robots'] as const;
+export const siteSections = ['home', 'research', 'publications', 'robots', 'career'] as const;
 export type Language = (typeof languageCodes)[number];
 export type Section = (typeof siteSections)[number];
 

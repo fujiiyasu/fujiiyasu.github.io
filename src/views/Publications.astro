@@ -11,19 +11,8 @@ const categoryLabels = language === 'en' ? categoriesEnglish : categories;
 const years = [...new Set(publications.map((item) => item.year))].sort((a, b) => b - a);
 const title = t('研究業績', 'Publications');
 const description = t('藤井康之の学術論文、国内外の学会発表、研究費と受賞。', 'Journal articles, conference presentations, grants, and awards of Yasuyuki Fujii.');
-const fundingEnglish = [
-  ['Engineering Research Encouragement Grant', 'Hattori Hokokai Foundation'],
-  ['39th Mazda Research Grant', 'Mazda Foundation'],
-  ['Sasakawa Scientific Research Grant', 'Japan Science Society'],
-  ['Support for Pioneering Research Initiated by the Next Generation', 'JST / RARA Student Fellow'],
-];
-const awardsEnglish = [
-  ['Best Presentation Award', 'ROBOMECH 2025'],
-  ['Outstanding Presentation Award', 'SI2024'],
-  ['Outstanding Presentation Award', 'SI2023'],
-  ['Outstanding Research Award', 'Graduate School of Information Science and Engineering, Ritsumeikan University'],
-  ['Young Presenter Award', 'RSJ2022'],
-];
+const byYear = years.map((year) => ({ year, items: publications.filter((item) => item.year === year) }));
+const ownName = /(藤井\s*康之|Y\. Fujii|Yasuyuki Fujii|Fujii Yasuyuki)/i;
 ---
 <Site title={title} description={description} section="publications" language={language}>
   <section class="shell page-intro">
@@ -41,34 +30,37 @@ const awardsEnglish = [
       <button type="reset">{t('クリア', 'Clear')}</button>
     </form>
     <p class="result-count" data-result data-format={t('{n} 件 / {total} 件', '{n} of {total} results')} aria-live="polite">{t(`${publications.length} 件`, `${publications.length} results`)}</p>
-    <ol class="publication-list">
-      {publications.map((original) => {
-        const english = citationInEnglish(original);
-        const item = language === 'en' ? english : original;
-        const other = language === 'en' ? original : english;
-        return <li class="publication" id={item.id} data-record data-year={item.year} data-kind={item.category} data-authorship={item.coauthor ? 'coauthor' : 'first'} data-other-text={`${other.title} ${other.authors} ${other.venue}`}>
-          <div class="publication-time"><time datetime={item.month ? `${item.year}-${String(item.month).padStart(2, '0')}` : `${item.year}`}>{item.year}</time></div>
-          <div>
-            <span class="tag">{categoryLabels[item.category]}{item.coauthor && ` · ${t('共著', 'Non-first author')}`}</span>
-            <h3 lang={item.language}>{item.pdfUrl ? <a href={item.pdfUrl} target="_blank" rel="noopener noreferrer">{item.title}</a> : item.title}</h3>
-            <p lang={item.language}>{item.authors}</p>
-            <p><span lang={/[ぁ-んァ-ン一-龯]/u.test(item.venue) ? 'ja' : 'en'}>{item.venue}</span>{item.note && ` · ${item.note}`}{item.peerReviewed && ` · ${t('査読あり', 'Peer reviewed')}`}</p>
-            {item.doi && <a class="doi" href={`https://doi.org/${item.doi}`}>{item.doi.startsWith('10.48550/arXiv.') ? `arXiv ${item.doi.split('arXiv.')[1]}` : `DOI ${item.doi}`}</a>}
-          </div>
-        </li>;
-      })}
-    </ol>
+    {byYear.map(({ year, items }) => (
+      <section class="publication-year" data-year-group aria-labelledby={`year-${year}`}>
+        <h3 id={`year-${year}`}>{t(`${year}年`, `${year}`)}</h3>
+        <ol class="publication-list">
+          {items.map((original) => {
+            const english = citationInEnglish(original);
+            const item = language === 'en' ? english : original;
+            const other = language === 'en' ? original : english;
+            return <li class="publication" id={item.id} data-record data-year={item.year} data-kind={item.category} data-authorship={item.coauthor ? 'coauthor' : 'first'} data-other-text={`${item.year} ${other.title} ${other.authors} ${other.venue}`}>
+              <span class="tag">{categoryLabels[item.category]}{item.coauthor && ` · ${t('共著', 'Non-first author')}`}</span>
+              <h4 lang={item.language}>{item.pdfUrl ? <a href={item.pdfUrl} target="_blank" rel="noopener noreferrer">{item.title}</a> : item.title}</h4>
+              <p lang={item.language}>{item.authors.split(ownName).map((part, index) => index % 2 ? <strong>{part}</strong> : part)}</p>
+              <p><span lang={/[ぁ-んァ-ン一-龯]/u.test(item.venue) ? 'ja' : 'en'}>{item.venue}</span>{item.note && ` · ${item.note}`}{item.peerReviewed && ` · ${t('査読あり', 'Peer reviewed')}`}</p>
+              {item.doi && <a class="doi" href={`https://doi.org/${item.doi}`}>{item.doi.startsWith('10.48550/arXiv.') ? `arXiv ${item.doi.split('arXiv.')[1]}` : `DOI ${item.doi}`}</a>}
+            </li>;
+          })}
+        </ol>
+      </section>
+    ))}
     <p class="empty-result" data-empty hidden>{t('条件に一致する業績がありません。キーワードや絞り込み条件を変更してください。', 'No publications match. Try another keyword or change the filters.')}</p>
   </section>
   <section class="shell section details-grid" aria-label={t('研究費・受賞', 'Funding and awards')}>
-    <div id="funding"><h2>{t('主な研究費', 'Selected funding')}</h2><dl class="data-list">{funding.map((row, index) => <div><dt>{row.period}</dt><dd>{t(row.title, fundingEnglish[index][0])}<small>{t(row.body, fundingEnglish[index][1])}</small></dd></div>)}</dl></div>
-    <div id="awards"><h2>{t('受賞', 'Awards')}</h2><dl class="data-list">{awards.map((row, index) => <div><dt>{t(row.period, row.period.replace('年度', ' (FY)'))}</dt><dd>{t(row.title, awardsEnglish[index][0])}<small>{t(row.body, awardsEnglish[index][1])}</small></dd></div>)}</dl></div>
+    <div id="funding"><h2>{t('主な研究費', 'Selected funding')}</h2><dl class="data-list">{funding.map((row) => <div><dt>{row.period}</dt><dd><a href={row.url}>{t(row.title, row.titleEn)}</a><small>{t(row.body, row.bodyEn)}</small></dd></div>)}</dl></div>
+    <div id="awards"><h2>{t('受賞', 'Awards')}</h2><dl class="data-list">{awards.map((row) => <div><dt>{t(row.period, row.period.replace('年度', ' (FY)'))}</dt><dd><a href={row.url}>{t(row.title, row.titleEn)}</a><small>{t(row.body, row.bodyEn)}</small></dd></div>)}</dl></div>
     <a href={legacyAwards} hreflang="ja">{t('研究費・奨学金・受賞の詳細', 'Full list of funding, scholarships, and awards (Japanese)')}</a>
   </section>
   <script>
     const form = document.querySelector<HTMLFormElement>('[data-filters]');
     const result = document.querySelector<HTMLElement>('[data-result]');
     const empty = document.querySelector<HTMLElement>('[data-empty]');
+    const yearGroups = document.querySelectorAll<HTMLElement>('[data-year-group]');
     const records = Array.from(document.querySelectorAll<HTMLElement>('[data-record]'));
 
     if (form && result && empty) {
@@ -90,6 +82,7 @@ const awardsEnglish = [
           row.hidden = !shown;
           if (shown) matches++;
         }
+        for (const group of yearGroups) group.hidden = !group.querySelector('[data-record]:not([hidden])');
         result!.textContent = (result!.dataset.format ?? '{n} / {total}').replace('{n}', String(matches)).replace('{total}', String(records.length));
         empty!.hidden = matches > 0;
       }
