@@ -71,7 +71,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .section-top h2, .details-grid h2, .publications > h2 { font-size: 1.2rem; line-height: 1.5; }
 .section-top a { font-size: .88rem; }
 .feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 57rem; }
-.topic-papers { font-size: .9rem; }
+.prototype-grid { margin-bottom: .6rem; }
+.prototype-grid .feature-card img { aspect-ratio: 4 / 3; }
 .feature-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--quiet); }
 .feature-card figcaption { display: flex; align-items: baseline; flex-wrap: wrap; gap: .1rem .65rem; padding-top: .45rem; }
 .feature-card figcaption a { font-weight: 600; }
@@ -97,7 +98,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .selected-list li a { display: inline-block; line-height: 1.5; }
 .selected-list li p, .publication p { color: var(--muted); font-size: .88rem; }
 .details-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 2rem; }
-.details-grid h2 { padding-bottom: .35rem; border-bottom: 1px solid var(--gold); }
+.details-more { grid-column: 1 / -1; justify-self: start; }
+.details-grid h2, .publications > h2 { padding-bottom: .35rem; border-bottom: 1px solid var(--gold); }
 .data-list, .education-list { margin-block: .2rem 0; }
 .data-list > div { display: grid; grid-template-columns: 7.35rem 1fr; gap: .6rem; }
 .data-list > div { padding-block: .55rem; border-bottom: 1px solid var(--rule); }
@@ -115,11 +117,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .topic { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; gap: 2rem; padding-block: 1.45rem; border-top: 1px solid var(--rule); }
 .topic h2 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); line-height: 1.45; }
 .topic p { margin-block: .55rem .5rem; max-width: 40rem; line-height: 1.9; }
-.topic-result { padding-top: .7rem; margin-top: .8rem; border-top: 1px solid var(--gold); }
-.topic-result h3 { font-size: 1rem; }
-.topic-result p { font-size: .94rem; }
+.topic-links { margin: .7rem 0 0; font-size: .9rem; }
+.topic-links > div { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: .6rem; padding-block: .1rem; }
+.topic-links dt { color: var(--muted); }
+.topic-links dd { display: flex; flex-wrap: wrap; gap: .1rem 1rem; margin: 0; }
 .topic img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--quiet); }
-.topic.text-only { display: block; }
 
 /* Robot entries and experiment videos */
 .robot-feature {
@@ -130,7 +132,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   padding-block: 1.35rem;
   border-top: 1px solid var(--rule);
 }
-.robot-photo { width: 100%; background: var(--quiet); }
+.robot-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--quiet); }
 .robot-info h2 { font-size: 1.5rem; line-height: 1.35; }
 .robot-info p { margin-top: .45rem; }
 .robot-info .robot-type { margin-top: .3rem; font-size: .88rem; color: var(--muted); }
@@ -183,6 +185,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .site-nav a { padding: .43rem .34rem .32rem; border-inline-start: 0; border-bottom: 2px solid transparent; font-size: .83rem; }
   .site-nav a[aria-current] { border-bottom-color: var(--gold); }
   .shell { width: calc(100% - 32px); }
+  .details-grid, .topic, .robot-feature { grid-template-columns: 1fr; }
+  .topic img { order: -1; }
 }
 @media (max-width: 490px) {
   .home-intro { grid-template-columns: 1fr; padding-top: 1.45rem; }
@@ -192,7 +196,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .feature-card img { aspect-ratio: 4 / 3; }
   .feature-card figcaption { display: block; }
   .feature-card figcaption span { display: block; font-size: .76rem; }
-  .details-grid, .topic, .robot-feature { grid-template-columns: 1fr; }
   .data-list > div { grid-template-columns: 6.6rem 1fr; }
   .education-list > div { grid-template-columns: 1fr; gap: .15rem; padding-block: .36rem; }
   .selected-list li { grid-template-columns: 2.65rem minmax(0, 1fr); gap: .33rem; }

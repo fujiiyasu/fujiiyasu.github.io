@@ -11,13 +11,19 @@ const categoryLabels = language === 'en' ? categoriesEnglish : categories;
 const years = [...new Set(publications.map((item) => item.year))].sort((a, b) => b - a);
 const title = t('研究業績', 'Publications');
 const description = t('藤井康之の学術論文、国内外の学会発表、研究費と受賞。', 'Journal articles, conference presentations, grants, and awards of Yasuyuki Fujii.');
+const separator = t('・', ' · ');
+const monthYear = (value: string) => {
+  const [year, month] = value.split('.').map(Number);
+  return t(`${year}年${month}月`, new Date(Date.UTC(year, month - 1)).toLocaleDateString('en-US', { year: 'numeric', month: 'short', timeZone: 'UTC' }).replace(' ', '\u00a0'));
+};
+const period = (value: string) => value.split('–').map(monthYear).join(' – ');
 const byYear = years.map((year) => ({ year, items: publications.filter((item) => item.year === year) }));
 const ownName = /(藤井\s*康之|Y\. Fujii|Yasuyuki Fujii|Fujii Yasuyuki)/i;
 ---
 <Site title={title} description={description} section="publications" language={language}>
   <section class="shell page-intro">
     <h1>{title}</h1>
-    <div class="jump-links"><a href="#funding">{t('研究費', 'Funding')}</a><a href="#awards">{t('受賞', 'Awards')}</a><a href={profile.links[0].url}>researchmap</a></div>
+    <div class="jump-links"><a href="#funding">{t('主な研究費', 'Selected funding')}</a><a href="#awards">{t('受賞', 'Awards')}</a><a href={profile.links[0].url}>researchmap</a></div>
   </section>
   <section class="shell publications" aria-labelledby="publication-title">
     <h2 id="publication-title">{t('論文・発表', 'Papers and presentations')}</h2>
@@ -39,10 +45,10 @@ const ownName = /(藤井\s*康之|Y\. Fujii|Yasuyuki Fujii|Fujii Yasuyuki)/i;
             const item = language === 'en' ? english : original;
             const other = language === 'en' ? original : english;
             return <li class="publication" id={item.id} data-record data-year={item.year} data-kind={item.category} data-authorship={item.coauthor ? 'coauthor' : 'first'} data-other-text={`${item.year} ${other.title} ${other.authors} ${other.venue}`}>
-              <span class="tag">{categoryLabels[item.category]}{item.coauthor && ` · ${t('共著', 'Non-first author')}`}</span>
+              <span class="tag">{categoryLabels[item.category]}{item.coauthor && `${separator}${t('共著', 'Non-first author')}`}</span>
               <h4 lang={item.language}>{item.pdfUrl ? <a href={item.pdfUrl} target="_blank" rel="noopener noreferrer">{item.title}</a> : item.title}</h4>
               <p lang={item.language}>{item.authors.split(ownName).map((part, index) => index % 2 ? <strong>{part}</strong> : part)}</p>
-              <p><span lang={/[ぁ-んァ-ン一-龯]/u.test(item.venue) ? 'ja' : 'en'}>{item.venue}</span>{item.note && ` · ${item.note}`}{item.peerReviewed && ` · ${t('査読あり', 'Peer reviewed')}`}</p>
+              <p><span lang={/[ぁ-んァ-ン一-龯]/u.test(item.venue) ? 'ja' : 'en'}>{item.venue}</span>{item.note && `${separator}${item.note}`}{item.peerReviewed && `${separator}${t('査読あり', 'Peer reviewed')}`}</p>
               {item.doi && <a class="doi" href={`https://doi.org/${item.doi}`}>{item.doi.startsWith('10.48550/arXiv.') ? `arXiv ${item.doi.split('arXiv.')[1]}` : `DOI ${item.doi}`}</a>}
             </li>;
           })}
@@ -52,9 +58,9 @@ const ownName = /(藤井\s*康之|Y\. Fujii|Yasuyuki Fujii|Fujii Yasuyuki)/i;
     <p class="empty-result" data-empty hidden>{t('条件に一致する業績がありません。キーワードや絞り込み条件を変更してください。', 'No publications match. Try another keyword or change the filters.')}</p>
   </section>
   <section class="shell section details-grid" aria-label={t('研究費・受賞', 'Funding and awards')}>
-    <div id="funding"><h2>{t('主な研究費', 'Selected funding')}</h2><dl class="data-list">{funding.map((row) => <div><dt>{row.period}</dt><dd><a href={row.url}>{t(row.title, row.titleEn)}</a><small>{t(row.body, row.bodyEn)}</small></dd></div>)}</dl></div>
-    <div id="awards"><h2>{t('受賞', 'Awards')}</h2><dl class="data-list">{awards.map((row) => <div><dt>{t(row.period, row.period.replace('年度', ' (FY)'))}</dt><dd><a href={row.url}>{t(row.title, row.titleEn)}</a><small>{t(row.body, row.bodyEn)}</small></dd></div>)}</dl></div>
-    <a href={legacyAwards} hreflang="ja">{t('研究費・奨学金・受賞の詳細', 'Full list of funding, scholarships, and awards (Japanese)')}</a>
+    <div id="funding"><h2>{t('主な研究費', 'Selected funding')}</h2><dl class="data-list">{funding.map((row) => <div><dt>{period(row.period)}</dt><dd><a href={row.url}>{t(row.title, row.titleEn)}</a><small>{t(row.body, row.bodyEn)}</small></dd></div>)}</dl></div>
+    <div id="awards"><h2>{t('受賞', 'Awards')}</h2><dl class="data-list">{awards.map((row) => <div><dt>{t(`${row.period}年`, row.period)}</dt><dd><a href={row.url}>{t(row.title, row.titleEn)}</a><small>{t(row.body, row.bodyEn)}</small></dd></div>)}</dl></div>
+    <a class="details-more" href={legacyAwards} hreflang="ja">{t('研究費・奨学金・受賞の詳細', 'Full list of funding, scholarships, and awards (Japanese)')}</a>
   </section>
   <script>
     const form = document.querySelector<HTMLFormElement>('[data-filters]');

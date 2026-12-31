@@ -5,6 +5,7 @@ export const categoriesEnglish = {
   international: 'International conference',
   domestic: 'Domestic conference',
   article: 'Review and commentary',
+  preprint: 'Preprint',
   thesis: 'Dissertation',
 };
 

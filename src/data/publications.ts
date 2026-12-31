@@ -5,6 +5,7 @@ export const categories = {
   international: '国際会議',
   domestic: '国内学会',
   article: '総説・解説',
+  preprint: 'プレプリント',
   thesis: '学位論文',
 } as const;
 
