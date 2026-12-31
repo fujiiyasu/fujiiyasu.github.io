@@ -7,6 +7,7 @@ export const photos = {
   biwakoX: asset('photos/biwako-x.jpg'),
   lake: asset('photos/lake-biwa.jpg'),
   biwakoSP: asset('photos/biwako-sp.jpg'),
+  biwakoY: asset('photos/biwako-y.jpg'),
   prototypeOctagonal: asset('photos/prototype-octagonal.jpg'),
   prototypeDisc: asset('photos/prototype-disc.jpg'),
   biwakoSPLake: asset('photos/biwako-sp-lake.jpg'),
@@ -84,6 +85,7 @@ export const topics = [
 export const prototypes = [
   { image: photos.prototypeOctagonal, caption: '八角形フレームの試作機', captionEn: 'Prototype with an octagonal frame', alt: '八角形のアルミフレームに透明な容器を載せた試作機', altEn: 'A prototype with a clear container on an octagonal aluminum frame' },
   { image: photos.prototypeDisc, caption: '円盤型フロートの試作機', captionEn: 'Prototype with a disc-shaped float', alt: '青い円盤型フロートの中央に制御ボックスを収めた試作機', altEn: 'A prototype with a control box in the center of a blue disc-shaped float' },
+  { image: photos.biwakoY, caption: 'BIWAKO-Y（回収用ロボット）', captionEn: 'BIWAKO-Y (recovery robot)', alt: '水面でBIWAKO-Xを先端に受けて運ぶBIWAKO-Y', altEn: 'BIWAKO-Y carrying BIWAKO-X at its bow on the water' },
 ];
 
 export const robots = [
