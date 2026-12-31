@@ -181,7 +181,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
   .brand { margin: .7rem 0 .65rem 1rem; }
   .languages { margin: .6rem 1rem .6rem .4rem; }
-  .site-nav { display: flex; justify-content: space-between; grid-column: 1 / -1; padding-inline: .66rem; }
+  .site-nav { display: flex; flex-wrap: wrap; justify-content: space-between; grid-column: 1 / -1; padding-inline: .66rem; }
   .site-nav a { padding: .43rem .34rem .32rem; border-inline-start: 0; border-bottom: 2px solid transparent; font-size: .83rem; }
   .site-nav a[aria-current] { border-bottom-color: var(--gold); }
   .shell { width: calc(100% - 32px); }
@@ -200,4 +200,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .education-list > div { grid-template-columns: 1fr; gap: .15rem; padding-block: .36rem; }
   .selected-list li { grid-template-columns: 2.65rem minmax(0, 1fr); gap: .33rem; }
   .field-list li { flex-wrap: wrap; }
+}
+@media (max-width: 400px) {
+  .site-nav a { padding-inline: .2rem; font-size: .75rem; }
 }

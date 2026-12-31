@@ -1,0 +1,22 @@
+---
+import Site from '../layouts/Site.astro';
+import { detourLinks } from '../data/detours';
+import { translated, type Language } from '../site';
+
+const { language } = Astro.props as { language: Language };
+const t = (ja: string, en: string) => translated(language, ja, en);
+const title = t('寄り道', 'Detours');
+const summary = t('研究の本筋から少し離れたものを、気ままに置いておく場所です。', 'A place for things a little off the main path of my research.');
+---
+<Site title={title} description={summary} section="detours" language={language}>
+  <section class="shell page-intro">
+    <h1>{title}</h1>
+    <p>{summary}</p>
+  </section>
+  <section class="shell section" aria-labelledby="links">
+    <div class="section-top"><h2 id="links">{t('リンク', 'Links')}</h2></div>
+    <ul class="field-list">
+      {detourLinks.map((link) => <li><div><h3><a href={t(link.url, link.urlEn)}>{t(link.title, link.titleEn)}</a></h3><p>{t(link.note, link.noteEn)}</p></div></li>)}
+    </ul>
+  </section>
+</Site>

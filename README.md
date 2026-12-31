@@ -1,6 +1,6 @@
 # 藤井康之 研究者サイト
 
-日英対応の研究者サイトです。プロフィール・研究・業績・ロボット・経歴と連絡先の各ページを、共通の表示部品とデータから生成します。日本語版はサイトのルート、英語版は `/en/` 以下にあります。
+日英対応の研究者サイトです。プロフィール・研究・業績・ロボット・経歴と連絡先・寄り道の各ページを、共通の表示部品とデータから生成します。日本語版はサイトのルート、英語版は `/en/` 以下にあります。
 
 ## 手元で表示する
 
@@ -27,6 +27,7 @@ Remove-Item Env:PUBLIC_FILE_PREVIEW
 | --- | --- |
 | 所属、学歴、リンク、研究費、受賞 | `src/data/profile.ts` |
 | 担当科目、委員歴、連絡先 | `src/data/career.ts` |
+| 寄り道ページのリンク | `src/data/detours.ts` |
 | 研究テーマ、ロボット、実験動画 | `src/data/projects.ts` |
 | 論文・学会発表などの一覧と英語表記 | `src/data/publications-portfolio.json`、`src/data/publications-en.ts` |
 | 各ページの日英本文と画面の文言 | `src/views/`、`src/layouts/Site.astro` |
